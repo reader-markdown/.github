@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:02,254
+Open a Markdown report in Chrome.
+
+2
+00:00:02,254 --> 00:00:10,375
+Click the pencil to edit a line in the preview.
+
+3
+00:00:10,375 --> 00:00:13,694
+Jump from the outline to the math and code.
+
+4
+00:00:13,694 --> 00:00:18,403
+Choose “Download offline HTML” to save one file.
+
+5
+00:00:18,403 --> 00:00:25,223
+Open the HTML offline in a browser without the extension.
+
+6
+00:00:25,223 --> 00:00:27,423
+Try it at readermarkdown.pages.dev
+

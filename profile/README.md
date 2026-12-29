@@ -12,7 +12,7 @@ Open a Markdown file where you already work. Both editions render Mermaid diagra
 
 ## Try a file
 
-- **Sending a report?** [Open the exported weekly report](https://readermarkdown.pages.dev/examples/weekly-report-en.html) in any browser. No extension is needed to read it. [See how to include images and check attachments](https://readermarkdown.pages.dev/guide/export).
+- **Sending a report?** [Try the offline export walkthrough](https://github.com/reader-markdown/.github/tree/main/profile/demo) with the original Markdown, a 27-second recording and the finished HTML. Or [read an exported weekly report](https://readermarkdown.pages.dev/examples/weekly-report-en.html) directly in your browser.
 - **Checking a diagram?** Open the [star trail example](https://readermarkdown.pages.dev/agent/chatgpt#preview) in ChatGPT desktop. Look for a three-step flowchart and a formula showing why 90 exposures of 20 seconds add up to 30 minutes.
 
 The ChatGPT edition requires a desktop client that supports Git marketplaces. It uses a remote MCP service to load the viewer. ChatGPT provides the selected text to the panel. ReaderMarkdown does not upload the document body to that service. [File access and permissions](https://readermarkdown.pages.dev/agent/chatgpt#permissions)
